@@ -1,0 +1,9 @@
+# Claude Code session/config data (local only)
+.claude/
+
+# macOS
+.DS_Store
+
+# temp
+*.tmp
+*~
